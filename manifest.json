@@ -1,0 +1,27 @@
+{
+    "schema_version": "1.0",
+    "repo_id": "se-zoo-fnd-model-observer",
+    "group": "foundations",
+    "category": "model-observer",
+    "label": "Model-Based Observers",
+    "color_accent": "#2ea043",
+    "items": [
+        {
+            "id": "luenberger",
+            "module_id": "E03",
+            "name": "Luenberger Observer",
+            "short_description": "A dynamic model provides a second source of information. The predict-correct cycle is the foundation of all modern state estimation.",
+            "group": "foundations",
+            "category": "model-observer",
+            "tags": ["observer", "model-based", "predict-correct", "pole-placement", "convergence"],
+            "year_introduced": 1964,
+            "key_paper": "Luenberger (1964)",
+            "complexity": "beginner",
+            "color_accent": "#2ea043",
+            "robot": "Pendulum",
+            "core_concept": "Model-based state reconstruction",
+            "use_cases": ["State reconstruction", "Velocity estimation", "Disturbance rejection"],
+            "related_items": ["velocity-from-pos", "kalman-filter"]
+        }
+    ]
+}
